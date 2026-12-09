@@ -1,20 +1,20 @@
 {
-  "name": "configargparse",
-  "package": "ConfigArgParse",
-  "version": "1.0.0",
-  "title": "مكتبة configargparse — مكتبة configargparse للغة APL للغة APL",
-  "description": "مكتبة configargparse للغة APL. كلمات عربية للغة APL تلف حزمة configargparse.",
-  "entry": "configargparse_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ConfigArgParse"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "configargparse"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-configargparse"
+ "name": "configargparse",
+ "package": "ConfigArgParse",
+ "version": "1.0.0",
+ "title": "مكتبة configargparse للغة APL",
+ "description": "مكتبة configargparse للغة APL. كلمات عربية للغة APL تلف حزمة configargparse.",
+ "entry": "configargparse_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ConfigArgParse"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "configargparse"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-configargparse"
 }
